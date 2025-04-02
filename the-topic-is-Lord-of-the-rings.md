@@ -1,4 +1,3 @@
-topic is lord of the rings
 the questions are going to be:
 1.where was lord of the rings filmed`?
 2.who was the director of lord of the rings?
